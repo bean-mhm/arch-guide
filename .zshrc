@@ -376,6 +376,16 @@ ggset() {
 
 # start a zsh session with network traffic routed through gg
 ggsh() {
+    local default_node="${GG_DEFAULT_NODE:-127.0.0.1:10808}"
+    local node
+    node=$(gg config | awk '/^node=/ {sub(/^node=/, ""); print}')
+
+    if [[ -z "$node" ]]; then
+        ggset "$default_node" || return 1
+        echo "no gg node was set, using GG_DEFAULT_NODE: $default_node"
+        node=$(gg config | awk '/^node=/ {sub(/^node=/, ""); print}')
+    fi
+
     env -u ALL_PROXY -u HTTP_PROXY -u HTTPS_PROXY \
         -u all_proxy -u http_proxy -u https_proxy \
     sudo -EH \
@@ -715,7 +725,7 @@ telnet-modem-tf-i60() {
         traceroute_pid=$!
 
         # allow the modem time to start the telnet daemon
-        sleep 5
+        sleep 3
 
 		echo " "
 		echo "===================== WARNING ======================"
@@ -786,3 +796,8 @@ dl-speed-test-urls() {
 [[ $- != *i* ]] && return
 
 # nothing for now, but an example would be `fastfetch --pipe 0`.
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/home/bean/.lmstudio/bin"
+# End of LM Studio CLI section
+
