@@ -374,16 +374,13 @@ ggset() {
     gg config -w "node=socks://Og@$1"
 }
 
+export GG_DEFAULT_NODE="127.0.0.1:10808"
+
 # start a zsh session with network traffic routed through gg
 ggsh() {
-    local default_node="${GG_DEFAULT_NODE:-127.0.0.1:10808}"
-    local node
-    node=$(gg config | awk '/^node=/ {sub(/^node=/, ""); print}')
-
-    if [[ -z "$node" ]]; then
-        ggset "$default_node" || return 1
-        echo "no gg node was set, using GG_DEFAULT_NODE: $default_node"
-        node=$(gg config | awk '/^node=/ {sub(/^node=/, ""); print}')
+    if [[ -z "$(gg config node)" ]]; then
+        echo "no gg node was set, using GG_DEFAULT_NODE: $GG_DEFAULT_NODE"
+        ggset "$GG_DEFAULT_NODE" || return 1
     fi
 
     env -u ALL_PROXY -u HTTP_PROXY -u HTTPS_PROXY \
@@ -800,4 +797,3 @@ dl-speed-test-urls() {
 # Added by LM Studio CLI (lms)
 export PATH="$PATH:/home/bean/.lmstudio/bin"
 # End of LM Studio CLI section
-
