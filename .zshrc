@@ -741,46 +741,56 @@ telnet-modem-tf-i60() {
     )
 }
 
-dl-speed-test() {
+dspeed() {
     local download_url="$1"
     if [[ -z "$download_url" ]]; then
-        echo "usage: dl-speed-test <download-url>"
-		echo "(run dl-speed-test-urls to see a list of URLs)"
+        echo "usage: dspeed <download-url>"
+		echo "(run dspeed-urls to see a list of URLs)"
         return 1
     fi
 	wget -O /dev/null $download_url
 }
 
-dl-speed-test-urls() {
-	echo "https://speed.cloudflare.com/__down?bytes=10000000"
-	echo "http://eu-central-1.linodeobjects.com/speedtest/10MB-speedtest"
-	echo "http://speedtest.tele2.net/10MB.zip"
-	echo "http://speedtest.wdc01.softlayer.com/downloads/test10.zip"
-	echo ""
-	echo "https://speed.cloudflare.com/__down?bytes=50000000"
-	echo ""
-	echo "https://speed.cloudflare.com/__down?bytes=100000000"
-	echo "https://nbg1-speed.hetzner.com/100MB.bin"
-	echo "http://speedtest.newark.linode.com/100MB-newark.bin"
-	echo "http://speedtest.tokyo2.linode.com/100MB-tokyo2.bin"
-	echo "http://speedtest.singapore.linode.com/100MB-singapore.bin"
-	echo "http://speedtest.atlanta.linode.com/100MB-atlanta.bin"
-	echo "http://speedtest.dallas.linode.com/100MB-dallas.bin"
-	echo "https://sgp-ping.vultr.com/vultr.com.100MB.bin"
-	echo "https://hnd-jp-ping.vultr.com/vultr.com.100MB.bin"
-	echo "https://fra-de-ping.vultr.com/vultr.com.100MB.bin"
-	echo "http://il-us-ping.vultr.com/vultr.com.100MB.bin"
-	echo "http://ga-us-ping.vultr.com/vultr.com.100MB.bin"
-	echo "https://nj-us-ping.vultr.com/vultr.com.100MB.bin"
-	echo "http://speedtest-nyc1.digitalocean.com/100mb.test"
-	echo "http://proof.ovh.net/files/100Mio.dat"
-	echo "http://proof.ovh.ca/files/100Mio.dat"
-	echo "http://speedtest.tele2.net/100MB.zip"
-	echo ""
-	echo "https://speed.cloudflare.com/__down?bytes=1000000000"
-	echo "http://speedtest-fra1.digitalocean.com/1gb.test"
-	echo ""
-	echo "http://speedtest-sgp1.digitalocean.com/5gb.test"
+dspeed-urls() {
+    echo "
+# direct links
+
+https://mirror.berlin.freifunk.net/speedtest/1G.bin
+https://lg.serverscamp.com/files/1GB.bin
+https://speedtest.dx1.bamboozle.me/1gb.bin
+https://45.153.34.90/files/1GB.bin
+https://nl1.lg.nexnode.cloud/files/1GB.bin
+https://sg1.oncemini.com/speed/1GB.bin
+https://jp1.oncemini.com/speed/1GB.bin
+https://pnb-freetoolsforweb.s3.us-east-2.amazonaws.com/samples/data/bin/sample-binary-1gb.bin
+https://gen.hexaqa.com/gen?type=bin&size=1gb
+https://test.researchdata.tuwien.ac.at/records/gtmxk-dmc46/files/random-file?download=1
+
+https://dl.steamdl.ir/download_test/1GB.bin
+https://speedme.ir/backend/garbage.php?ckSize=1024
+https://st.bardia.tech/backend/garbage.php?ckSize=1024
+https://fastme.ir/backend/garbage.php?ckSize=1024
+
+# webpages
+
+https://speedtest1.irancell.ir/
+https://tabriz1.irancell.ir/
+https://shiraz1.irancell.ir/
+https://mashhad1.irancell.ir/
+https://esfahan1.irancell.ir/
+https://ahvaz1.irancell.ir/
+https://rhaspd2.mci.ir/
+https://tzbspd2.mci.ir/
+https://efmspd2.mci.ir/
+https://AHESPD2.mci.ir/
+https://speedtest1.shatel.ir/
+https://sp1.hiweb.ir/
+https://Telecom	speedtest1.mabnatelecom.com/
+https://speed.atinet.ir/
+https://speedtest-3.maxnet.ir/
+https://st1.aminidc.com/
+https://speedtest1.chapar.net/
+"
 }
 
 
