@@ -1013,7 +1013,7 @@ Needless to say, this is different for every person. The following is just the l
 ## AUR
 
 ```
-anydesk-bin debtap deckcraft-bin freedownloadmanager gapless gg-bin glcapsviewer-git google-chrome gradia gridcraft-bin heroic-games-launcher-bin jamesdsp linwood-butterfly-bin localsend-bin lynx-share-bin material-maker-bin nautilus-code photocraft-bin psiphonlinuxgui rayburst-bin redsocks2 reflector-simple unified-remote-server v2rayn-bin ventoy-bin visual-studio-code-bin vulkan-caps-viewer-wayland-bin wordcraft-bin
+anydesk-bin debtap deckcraft-bin excalidraw-pake-bin freedownloadmanager gapless gg-bin glcapsviewer-git google-chrome gradia gridcraft-bin heroic-games-launcher-bin jamesdsp linwood-butterfly-bin localsend-bin lynx-share-bin material-maker-bin nautilus-code photocraft-bin psiphonlinuxgui rayburst-bin redsocks2 reflector-simple unified-remote-server v2rayn-bin ventoy-bin visual-studio-code-bin vulkan-caps-viewer-wayland-bin wordcraft-bin
 ```
 
 # Switching to proprietary NVIDIA drivers
