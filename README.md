@@ -491,24 +491,27 @@ __Another reminder that these settings are subjective.__
 
 3. Find __Close window__ and set its shortcut to _[Super+W]_.
 
-4. Find __Launch calculator__ and set its shortcut to _[Super+Z]_.
+4. Find __Toggle fullscreen mode__ and set its shortcut to _[Super+F]_.
 
-5. Go to __Custom Shortcuts__ and click __Add Shortcut__.
+5. Find __Launch calculator__ and set its shortcut to _[Super+Z]_.
 
-6. Add a new shortcut named __Open Terminal__ and set the __Command__ to `kgx &` and the __Shortcut__ to _[Super+Q]_.
+6. Go to __Custom Shortcuts__ and click __Add Shortcut__.
 
-7. Add another one named __Open Files__ with command `nautilus --new-window` and shortcut _[Super+E]_.
+7. Add a new shortcut named __Open Terminal__ and set the __Command__ to `kgx &` and the __Shortcut__ to _[Super+Q]_.
 
-8. One more: __Open Mission Center__, `missioncenter`, _[Ctrl+Shift+Esc]_.
+8. Add another one named __Open Files__ with command `nautilus --new-window` and shortcut _[Super+E]_.
+
+9. One more: __Open Mission Center__, `missioncenter`, _[Ctrl+Shift+Esc]_.
 
 We can now:
 
 1. Hit _[Super+N]_ to open and close the notification panel.
 2. Hit _[Super+W]_ to close the focused window.
-3. Hit _[Super+Z]_ to open the calculator.
-4. Hit _[Super+Q]_ to quickly open a new terminal window.
-5. Hit _[Super+E]_ to open a new file manager window.
-6. Hit _[Ctrl+Shift+Esc]_ to open Mission Center, once we install it in later steps.
+3. Hit _[Super+F]_ to toggle fullscreen mode for the current window.
+4. Hit _[Super+Z]_ to open the calculator.
+5. Hit _[Super+Q]_ to quickly open a new terminal window.
+6. Hit _[Super+E]_ to open a new file manager window.
+7. Hit _[Ctrl+Shift+Esc]_ to open Mission Center, once we install it in later steps.
 
 > [Mission Center](https://missioncenter.io/) is similar to the task manager on Windows. It shows us how different programs are utilizing our hardware along with CPU and GPU usage graphs, temperature graphs, and so forth. We'll install Mission Center in later steps.
 
