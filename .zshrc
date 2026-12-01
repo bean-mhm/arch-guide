@@ -89,6 +89,7 @@ fi
 # environment variables
 #-----------------------------------------------------------
 
+export PATH="$HOME/.local/bin:$PATH"
 export EDITOR="code --wait"
 export FILE_MANAGER=nautilus
 
